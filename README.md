@@ -185,7 +185,6 @@ mulabbi/
 │       └── services/            # Smart Dispatch Engine & Site Intelligence
 ├── website-frontend/            # React + Vite MoHU & Admin Operations Web Portal
 ├── website-backend/             # Node.js Administrative Backend
-├── mulabbi.code-workspace       # Unified VS Code Workspace Configuration
 └── README.md                    # Project Documentation
 ```
 
