@@ -1,0 +1,26 @@
+{
+  "weights": {
+    "hr": 0.29,
+    "temp": 0.31,
+    "chronic": 0.41
+  },
+  "thresholds": {
+    "alpha1": 0.3,
+    "alpha2": 0.7
+  },
+  "ranges": {
+    "heart_rate": {
+      "min": 40.0,
+      "max": 180.0
+    },
+    "temperature": {
+      "min": 35.0,
+      "max": 42.0
+    }
+  },
+  "labels": {
+    "1": "LOW",
+    "2": "MODERATE",
+    "3": "HIGH"
+  }
+}

@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"name": "Pilgrim & Volunteer App (Frontend)",
+			"path": "app/pilgrim-volunteer-app"
+		},
+		{
+			"name": "App Backend (Node.js & AI Service)",
+			"path": "app/backend"
+		},
+		{
+			"name": "MoHU & Admin Web Portal (Frontend)",
+			"path": "website-frontend"
+		},
+		{
+			"name": "MoHU & Admin Web Portal (Backend)",
+			"path": "website-backend"
+		}
+	],
+	"settings": {
+		"editor.formatOnSave": true
+	}
+}

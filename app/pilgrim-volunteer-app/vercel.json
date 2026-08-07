@@ -1,0 +1,7 @@
+{
+  "build": {
+    "env": {
+      "VITE_API_BASE": "https://mulabbi-app-backend.onrender.com"
+    }
+  }
+}

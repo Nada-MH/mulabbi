@@ -1,0 +1,8 @@
+{
+  "generatedAt": "2026-04-18T19:46:49.933130",
+  "artifacts": [
+    "health_risk.joblib",
+    "health_risk.json"
+  ],
+  "notes": "Mulabbi AI service uses a lightweight saved configuration for health risk scoring."
+}

@@ -1,0 +1,44 @@
+# ==============================================================================
+# Mulabbi Unified Platform - Git Ignore Rules
+# ==============================================================================
+
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Environment Variables & Secrets (Keep .env.example templates)
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+!.env.example
+
+# Build Outputs & Deployment Cache
+dist/
+build/
+out/
+.vercel/
+*.log
+
+# SQLite Database Files & Temporary Data
+*.db
+*.sqlite
+*.sqlite3
+
+# Operating System & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
