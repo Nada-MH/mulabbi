@@ -196,6 +196,4 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 
 ---
 
-<p center>
-  Made with ❤️ for Pilgrims of the Holy Mosques.
-</p>
+
